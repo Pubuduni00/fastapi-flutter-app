@@ -1,0 +1,1 @@
+project with FastAPI backend and Flutter frontend with database connectivity(mongodb)

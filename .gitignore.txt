@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+fastapi_flutter_app/build/
+.idea/
+.vscode/
